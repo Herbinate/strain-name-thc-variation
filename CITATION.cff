@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and link to the source page."
+type: dataset
+title: "Same strain name, different THC: 17,791 cannabis flower lab tests in Nevada"
+authors:
+  - family-names: "Damian"
+    given-names: "Andrew"
+    affiliation: "Herbinate"
+    orcid: "https://orcid.org/0009-0005-1265-951X"
+    website: "https://herbinate.com/"
+version: "2026.12"
+date-released: "2026-12-25"
+license: CC-BY-4.0
+url: "https://herbinate.com/research/strain-name-thc-variation"
