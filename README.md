@@ -80,4 +80,4 @@ The share explained by the name is adjusted for the number of names. The result 
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit the source with a link:
 
-> Andrew Damian, Herbinate (2026). Same strain name, different THC: 17,791 cannabis flower lab tests in Nevada. Edition 2026-12. https://herbinate.com/research/strain-name-thc-variation
+> Andrew Damian, Herbinate (2026). Same strain name, different THC: 17,791 cannabis flower lab tests in Nevada. Edition 2026-12. https://herbinate.com/research/strain-name-thc-variation https://doi.org/10.5281/zenodo.25643023
